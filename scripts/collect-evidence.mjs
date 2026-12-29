@@ -69,7 +69,9 @@ for (const [label, args] of [
     : label === "python"
       ? python
       : process.platform === "win32" ? "npm.cmd" : "npm";
-  const result = spawnSync(executable, args, { encoding: "utf8", timeout: 30000 });
+  const result = spawnSync(executable, args, {
+    encoding: "utf8", timeout: 30000, shell: label === "npm" && process.platform === "win32",
+  });
   envLines.push(`${label} version: ${(result.stdout || result.stderr || "unknown").trim()}`);
 }
 envLines.push(`PYTHON=${python}`, `CHROME_PATH=${chrome}`);

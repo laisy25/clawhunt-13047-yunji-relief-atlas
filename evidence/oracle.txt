@@ -1,5 +1,5 @@
 $ python verifier/oracle.py
-# exit=0 elapsed=0.7s
+# exit=0 elapsed=0.8s
 
 terrain 129x129 min=268.6 max=1729.8 mean=760.2 sha256=0b206c9ee9432f2b…
 landmarks 5; samples 14

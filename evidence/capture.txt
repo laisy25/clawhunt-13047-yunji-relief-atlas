@@ -1,9 +1,9 @@
 $ node scripts/capture-screenshots.mjs
-# exit=0 elapsed=6.8s
+# exit=0 elapsed=7.7s
 
-overview-1440.png <- http://127.0.0.1:50570/reference/
-probe-1440.png <- http://127.0.0.1:50570/reference/
-peak-1440.png <- http://127.0.0.1:50570/reference/
-valley-1440.png <- http://127.0.0.1:50570/reference/
+overview-1440.png <- http://127.0.0.1:62872/reference/
+probe-1440.png <- http://127.0.0.1:62872/reference/
+peak-1440.png <- http://127.0.0.1:62872/reference/
+valley-1440.png <- http://127.0.0.1:62872/reference/
 postcard-1600.png <- exportPostcard() at the overview
-mobile-390.png <- http://127.0.0.1:50570/reference/ (desktop overview distance 13095.38)
+mobile-390.png <- http://127.0.0.1:62872/reference/ (desktop overview distance 13095.38)

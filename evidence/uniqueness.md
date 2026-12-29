@@ -19,7 +19,7 @@
 
 ## 指纹与哈希
 
-- `python identify.py --json` 输出 61 个文件（编写时）、逐文件 SHA-256 与 `packageSha256`；文本按 LF 归一化。
+- `python identify.py --json` 输出非 evidence 文件清单、逐文件 SHA-256 与 `packageSha256`；文本按 LF 归一化。
 - `evidence/sha256sums.txt` 固定所有非 evidence 跟踪文件的哈希；`input/SHA256SUMS` 固定输入文件哈希。
 - `python identify.py --compare <另一题包根目录>` 可报告内容哈希相同文件数；本包与团队公开的 Eaves Post / Voice Dashboard 只共享交付结构，不共享题材/数据/代码。
 

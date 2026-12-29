@@ -5,9 +5,14 @@
   "scenario": "地形地图",
   "format": "Visual Coding 3D 场景",
   "difficulty": "中等",
-  "fileCount": 59,
-  "packageSha256": "b8112d852d71f1be1d7b35635406269b2167fd2e00e4cef8fe51947d74bd8fb5",
+  "fileCount": 51,
+  "packageSha256": "fae59ac9a3e186814736ea2b2361e73c2755b4a4c7df50f0eebac5dd8e04ad10",
   "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 86,
+      "sha256": "c3aac22cfa527363fc0ee15bc1dfc93000acc9e1086488df2178a3563747202a"
+    },
     {
       "path": ".gitignore",
       "bytes": 92,
@@ -16,7 +21,7 @@
     {
       "path": "DESIGN_NOTES.md",
       "bytes": 6819,
-      "sha256": "19fd1b119ab5419ace0efd880e241c00023ad62498b4e49c5f85188bc79534a0"
+      "sha256": "b68fd8df933b9058007dd11e5a06a76c10fda9d92604ae5b55d96b552d718579"
     },
     {
       "path": "docs/BLOCKING_CRITERIA.md",
@@ -26,77 +31,17 @@
     {
       "path": "docs/RUBRIC.md",
       "bytes": 10682,
-      "sha256": "f278d84126064541fce0173a7d96524944f80af15971bb762db2dee3e4d1ebbb"
+      "sha256": "6c4d9bee34b7527490bf8f0335122e459ae72a9fb3c023ed8c83f15873d69129"
     },
     {
       "path": "docs/TRACEABILITY.md",
       "bytes": 4198,
-      "sha256": "0c6c8d5a33e5789522804b8cae7e0a5e8928494cf61c221677790f4c6c46e40e"
-    },
-    {
-      "path": "evidence/capture.txt",
-      "bytes": 416,
-      "sha256": "47e272251f514b043759d1778bfbad0c1a2783c925e0f44138541b2be4a53567"
-    },
-    {
-      "path": "evidence/console-network.txt",
-      "bytes": 525,
-      "sha256": "2d94480e276dd817b6bd5a0d4a5c3a8419a6958c2237683ac76e5723a15d48e5"
-    },
-    {
-      "path": "evidence/e2e.txt",
-      "bytes": 1621,
-      "sha256": "5e432cb64fe4ed75226f7521dae4f5a3feadb5d99a7fdf6ffdf67f316b77f277"
-    },
-    {
-      "path": "evidence/generator-check.txt",
-      "bytes": 139,
-      "sha256": "6102cc747dcb37cff482160bafbd8e023ced62e7cfbdbe66aefaf80b275de79c"
-    },
-    {
-      "path": "evidence/oracle.txt",
-      "bytes": 690,
-      "sha256": "71147e2483994fe43b11c4770f938b53f5de0727ed8a0aa280075ee58d0cb8d4"
-    },
-    {
-      "path": "evidence/screenshots/mobile-390.png",
-      "bytes": 94564,
-      "sha256": "c7f7872ee65b7a26f2f5eca4626cec24451175e467a14661a68fa87b5dd18e42"
-    },
-    {
-      "path": "evidence/screenshots/overview-1440.png",
-      "bytes": 294482,
-      "sha256": "e1e3bea2eaf3720ced5af8224af7253ea44067043abcbd225e6faa7d028cddde"
-    },
-    {
-      "path": "evidence/screenshots/peak-1440.png",
-      "bytes": 277326,
-      "sha256": "d3d74817dabf40571b10f4d1b98d941f78097de532ec2b5a0a4c6e4d590d18d5"
-    },
-    {
-      "path": "evidence/screenshots/postcard-1600.png",
-      "bytes": 489866,
-      "sha256": "6187978998d435b0dd9b8116ebc674e6dbceb408b218d64a8c31f2937a9fce06"
-    },
-    {
-      "path": "evidence/screenshots/probe-1440.png",
-      "bytes": 292338,
-      "sha256": "678cf34348a1f39c9ae169255c2178ead572eb83a75cdf432de95fe79d224cd3"
-    },
-    {
-      "path": "evidence/screenshots/valley-1440.png",
-      "bytes": 264816,
-      "sha256": "0e98560bb8adc035aae446b55030088f81fdfcccb9afeb6837b1d7abd7a5a3c3"
-    },
-    {
-      "path": "evidence/unit.txt",
-      "bytes": 867,
-      "sha256": "1e58d9aff9032cd7c182ac3ab65d4886d9e928d2ca7c75602eae6a4c2f59fb47"
+      "sha256": "15fbdc5e0fd1784fd6bae31f144607ecc2f5047cdd92b0bc34e653f2546e0e13"
     },
     {
       "path": "identify.py",
-      "bytes": 4317,
-      "sha256": "4db8230d6c7736fb7724fcbfd81450e3e011ea4aa9cf2b5233a7f10e7eb50232"
+      "bytes": 4329,
+      "sha256": "350533bb19ee29347e1e469931148eaa0a0bfd48027fa5fcdda442605dd68870"
     },
     {
       "path": "input/ACCEPTANCE_INTERFACE.md",
@@ -149,6 +94,11 @@
       "sha256": "678cf34348a1f39c9ae169255c2178ead572eb83a75cdf432de95fe79d224cd3"
     },
     {
+      "path": "input/SHA256SUMS",
+      "bytes": 1212,
+      "sha256": "cfb114b8bc85e5a165bd075ec70d81e65bf661ee0b4393934371af986fed8f1f"
+    },
+    {
       "path": "input/terrain-heightmap.png",
       "bytes": 10777,
       "sha256": "84a640ce66deb22492c3ed288d948e6da00d72b82275fb74900aa0e8aec71d88"
@@ -185,8 +135,13 @@
     },
     {
       "path": "package.json",
-      "bytes": 978,
-      "sha256": "db8967de825a67181af9b67202cca75d228942e4b8acbb3d7be41d9e8347a7db"
+      "bytes": 1025,
+      "sha256": "221fe86a683c3c13ceb7fe6fecc8b273aa93c662f3fc9c7c1769b31534b8918e"
+    },
+    {
+      "path": "README.md",
+      "bytes": 8898,
+      "sha256": "57151e10af01532ceb4deaf8128262fbb61337c03b21d6d5554b6aefd1a54552"
     },
     {
       "path": "reference/index.html",
@@ -200,8 +155,8 @@
     },
     {
       "path": "reference/src/app.js",
-      "bytes": 40348,
-      "sha256": "24ca4b7b5b2128cf1e998e475d3ba65dd0515e595eed67ac8e647611e9b83f1f"
+      "bytes": 40043,
+      "sha256": "fd06127d216f2a5d75036076309521ea0b5614bce985bf738f0722c6672ca812"
     },
     {
       "path": "reference/src/terrain-core.js",
@@ -220,8 +175,13 @@
     },
     {
       "path": "scripts/collect-evidence.mjs",
-      "bytes": 4171,
-      "sha256": "8ee7e541f25fdaea585ad2609318b1432f8e2b0912eafbc29d81473a1faf450b"
+      "bytes": 4407,
+      "sha256": "9be8ac6fe85ae58c3fb0cc8dcc42eff8bdfdb32a45524517faceee23c9fd55fe"
+    },
+    {
+      "path": "scripts/hash-inputs.py",
+      "bytes": 624,
+      "sha256": "63ef71eb4be3bb529202a081c8178a918662e9d114be9d04552c9a7c35c57409"
     },
     {
       "path": "SOURCES_AND_LICENSES.md",

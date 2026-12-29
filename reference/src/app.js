@@ -39,15 +39,6 @@ function roundRectPath(ctx, x, y, width, height, radius) {
   ctx.closePath();
 }
 
-function fitText(ctx, text, maxWidth) {
-  if (ctx.measureText(text).width <= maxWidth) return text;
-  const characters = Array.from(text);
-  while (characters.length > 0 && ctx.measureText(`${characters.join("")}…`).width > maxWidth) {
-    characters.pop();
-  }
-  return `${characters.join("")}…`;
-}
-
 /**
  * Minimal declutter: labels keep the same x, but when their boxes would
  * overlap, later boxes are lifted above earlier ones. `items` need x, y,

@@ -1,0 +1,75 @@
+﻿== Clean-run evidence ==
+source commit: fb89097fb6790d78f395545e694b2a37a5b71dae
+clone: git clone C:\Users\36315\Documents\Codex\ClawHunt-Control\data\ClawHunt-DSH\13047\owner\project <temp>/repo
+node_modules before npm ci: False
+
+== npm ci ==
+
+added 3 packages, and audited 4 packages in 5s
+
+found 0 vulnerabilities
+exit=0
+
+== npm run verify ==
+
+> clawhunt-13047-yunji-relief-atlas@1.0.0 verify
+> npm run oracle && npm run check:data && npm test
+
+
+> clawhunt-13047-yunji-relief-atlas@1.0.0 oracle
+> python verifier/oracle.py
+
+terrain 129x129 min=268.6 max=1729.8 mean=760.2 sha256=0b206c9ee9432f2b…
+landmarks 5; samples 14
+contours interval= 50 m: levels=29 segments=7951 indexSegments=1694 indexLevels=[500, 750, 1000, 1250, 1500]
+contours interval=100 m: levels=15 segments=3946 indexSegments=712 indexLevels=[500, 1000, 1500]
+contours interval=200 m: levels=7 segments=2014 indexSegments=274 indexLevels=[1000]
+legend: 269–500 m | 500–700 m | 700–900 m | 900–1100 m | 1100–1300 m | 1300–1500 m | 1500–1650 m | 1650–1730 m
+wrote C:\Users\36315\Documents\Codex\ClawHunt-Control\data\ClawHunt-DSH\13047\owner\.tmp\clean-run\repo\verifier\expected.json
+
+> clawhunt-13047-yunji-relief-atlas@1.0.0 check:data
+> python input/generate_terrain.py --check
+
+OK: terrain.json and landmarks.json verified (129x129, 268.6..1729.8 m)
+
+> clawhunt-13047-yunji-relief-atlas@1.0.0 test
+> node --test tests/unit.test.mjs tests/e2e.test.mjs
+
+▶ Yunji relief map reference — browser acceptance
+  ✔ P1/P2 boot: four-part package data loads offline, zero console errors (17.5403ms)
+  ✔ V1/V2 initial frame: terrain is rendered, inside the viewport and colour-banded (199.5269ms)
+  ✔ V5/F6 landmark labels track their projected terrain points (281.3928ms)
+  ✔ Q1/Q2/F4 terrain probe: click reads the oracle elevation, in 0.1 m (683.2961ms)
+  ✔ F2 orbit, pan and zoom change the camera without creating a probe (1626.6927ms)
+  ✔ F2 touch: one-finger rotate and two-finger pinch work on a touch context (2555.2608ms)
+  ✔ F8 keyboard: arrows orbit, = zooms and Home returns to the overview (848.6076ms)
+  ✔ F3 view presets and reset move to the documented targets (871.6364ms)
+  ✔ F5/F6 landmark buttons and the panel list select the same feature (1036.7724ms)
+  ✔ F5 layer toggles change the rendered frame and their aria state (2291.5481ms)
+  ✔ Q3/Q4 contour interval rebuilds the mesh against the oracle (632.8059ms)
+  ✔ F7 caption enforces 24 code points, falls back to the default, and is untrusted text (84.4203ms)
+  ✔ Q7/F7 postcard: 1600×1000 PNG, current state, legend, caption and download (2628.3887ms)
+  ✔ F9 mobile 390×844: no horizontal overflow, terrain in view, export available (1680.9802ms)
+  ✔ S1 no external requests and no runtime errors after the whole suite (0.2794ms)
+✔ Yunji relief map reference — browser acceptance (19547.7993ms)
+✔ DEM metadata is internally consistent and matches the independent oracle (2.7748ms)
+✔ landmarks are unique, in bounds, and their elevations equal the DEM (0.6042ms)
+✔ bilinear sampling clamps, hits raw grid values, averages cells, and matches oracle samples (0.1904ms)
+✔ hypsometric bands cover the full range and the legend labels match the oracle (0.173ms)
+✔ contour levels, index levels and segment counts match the independent oracle (119.2911ms)
+✔ contour geometry is finite, inside the tile, level-flat and deterministic (39.0843ms)
+✔ camera, contour and postcard tokens stay inside their documented ranges (0.3708ms)
+✔ clamp keeps orbit and zoom limits finite (0.1109ms)
+ℹ tests 24
+ℹ suites 0
+ℹ pass 24
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 20005.8654
+exit=0
+
+== git status --short ==
+runtime fetch from a node_modules-free fresh clone: HTTP 200, 4255 chars, title=true
+server port: 45321; served from clean clone with no node_modules: True
