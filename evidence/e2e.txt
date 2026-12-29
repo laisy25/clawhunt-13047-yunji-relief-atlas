@@ -1,0 +1,28 @@
+$ node --test tests/e2e.test.mjs
+# exit=0 elapsed=18.8s
+
+▶ Yunji relief map reference — browser acceptance
+  ✔ P1/P2 boot: four-part package data loads offline, zero console errors (30.6464ms)
+  ✔ V1/V2 initial frame: terrain is rendered, inside the viewport and colour-banded (230.9661ms)
+  ✔ V5/F6 landmark labels track their projected terrain points (296.9477ms)
+  ✔ Q1/Q2/F4 terrain probe: click reads the oracle elevation, in 0.1 m (739.1588ms)
+  ✔ F2 orbit, pan and zoom change the camera without creating a probe (1684.3172ms)
+  ✔ F2 touch: one-finger rotate and two-finger pinch work on a touch context (2538.2729ms)
+  ✔ F8 keyboard: arrows orbit, = zooms and Home returns to the overview (871.0135ms)
+  ✔ F3 view presets and reset move to the documented targets (866.6482ms)
+  ✔ F5/F6 landmark buttons and the panel list select the same feature (1005.6161ms)
+  ✔ F5 layer toggles change the rendered frame and their aria state (2277.6696ms)
+  ✔ Q3/Q4 contour interval rebuilds the mesh against the oracle (633.0461ms)
+  ✔ F7 caption enforces 24 code points, falls back to the default, and is untrusted text (56.7916ms)
+  ✔ Q7/F7 postcard: 1600×1000 PNG, current state, legend, caption and download (2268.3678ms)
+  ✔ F9 mobile 390×844: no horizontal overflow, terrain in view, export available (1618.4768ms)
+  ✔ S1 no external requests and no runtime errors after the whole suite (0.2007ms)
+✔ Yunji relief map reference — browser acceptance (18222.2965ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 18670.1394

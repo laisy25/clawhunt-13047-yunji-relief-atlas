@@ -1,0 +1,19 @@
+$ node --test tests/unit.test.mjs
+# exit=0 elapsed=0.5s
+
+✔ DEM metadata is internally consistent and matches the independent oracle (3.2758ms)
+✔ landmarks are unique, in bounds, and their elevations equal the DEM (0.7995ms)
+✔ bilinear sampling clamps, hits raw grid values, averages cells, and matches oracle samples (0.2392ms)
+✔ hypsometric bands cover the full range and the legend labels match the oracle (0.2222ms)
+✔ contour levels, index levels and segment counts match the independent oracle (181.3707ms)
+✔ contour geometry is finite, inside the tile, level-flat and deterministic (59.0242ms)
+✔ camera, contour and postcard tokens stay inside their documented ranges (0.4054ms)
+✔ clamp keeps orbit and zoom limits finite (0.1233ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 409.3225

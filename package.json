@@ -1,0 +1,28 @@
+{
+  "name": "clawhunt-13047-yunji-relief-atlas",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "ClawHunt #13047 · 云脊·立体地形图台 — a complete 3D terrain-map task package (medium) with a runnable offline reference, independent oracle, tests and a yes/no rubric.",
+  "license": "MIT",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "test:unit": "node --test tests/unit.test.mjs",
+    "test:e2e": "node --test tests/e2e.test.mjs",
+    "test": "node --test tests/unit.test.mjs tests/e2e.test.mjs",
+    "oracle": "python verifier/oracle.py",
+    "check:data": "python input/generate_terrain.py --check",
+    "hashes": "python scripts/hash-inputs.py",
+    "capture": "node scripts/capture-screenshots.mjs",
+    "collect": "node scripts/collect-evidence.mjs",
+    "verify": "npm run oracle && npm run check:data && npm test"
+  },
+  "devDependencies": {
+    "playwright-core": "1.66.1",
+    "pngjs": "7.0.0",
+    "three": "0.188.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "name": "云脊·立体地形图台",
+  "version": "1.0.0",
+  "color": {
+    "background": "#F5F1E7",
+    "panel": "#FBF8F1",
+    "ink": "#2B2A26",
+    "muted": "#6F675B",
+    "accent": "#B4553A",
+    "border": "#D9CFBD",
+    "terrainBase": "#D9CBB3",
+    "terrainSkirt": "#C8B89E",
+    "contour": "#5B4A3A",
+    "contourIndex": "#3A2F26",
+    "labelBackground": "#FFFDF6",
+    "labelBorder": "#CBBFA9"
+  },
+  "terrain": {
+    "bandUpperBounds": [500, 700, 900, 1100, 1300, 1500, 1650],
+    "bandColors": [
+      "#4C7A68",
+      "#6E9673",
+      "#9BAC7E",
+      "#C7BE8A",
+      "#D8AA72",
+      "#CA855C",
+      "#AE5F4D",
+      "#E6D9C3"
+    ],
+    "hillshade": {
+      "sunVector": [-0.55, 0.72, -0.42],
+      "ambient": 0.62,
+      "diffuse": 0.38
+    }
+  },
+  "contour": {
+    "interval": 100,
+    "options": [50, 100, 200],
+    "indexEveryLines": 5
+  },
+  "camera": {
+    "fov": 40,
+    "near": 10,
+    "far": 60000,
+    "minDistance": 1200,
+    "maxDistance": 15000,
+    "minPolarDeg": 15,
+    "maxPolarDeg": 85,
+    "views": {
+      "overview": {
+        "label": "全景",
+        "azimuthDeg": 25,
+        "polarDeg": 55,
+        "distance": 10000,
+        "target": [0, 850, 0]
+      },
+      "peak": {
+        "label": "主峰",
+        "azimuthDeg": 42,
+        "polarDeg": 58,
+        "distance": 2800,
+        "targetLandmark": "wanghai"
+      },
+      "valley": {
+        "label": "溪谷",
+        "azimuthDeg": -28,
+        "polarDeg": 66,
+        "distance": 2600,
+        "targetLandmark": "dieshi"
+      }
+    }
+  },
+  "postcard": {
+    "width": 1600,
+    "height": 1000,
+    "title": "云脊地质公园",
+    "subtitle": "立体地形图 · 明信片",
+    "defaultCaption": "把山脊寄给远方",
+    "maxCaptionChars": 24
+  },
+  "fonts": {
+    "display": "Georgia, 'Noto Serif SC', 'Songti SC', 'SimSun', serif",
+    "body": "'Segoe UI', 'Noto Sans SC', 'Microsoft YaHei', 'PingFang SC', sans-serif"
+  }
+}

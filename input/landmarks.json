@@ -1,0 +1,66 @@
+{
+  "region": "云脊地质公园",
+  "note": "地名、坐标与高程均为虚构合成；grid 为 [列, 行]，左上角为 (0, 0)。",
+  "landmarks": [
+    {
+      "id": "wanghai",
+      "name": "望海顶",
+      "kind": "peak",
+      "kindLabel": "主峰",
+      "grid": [
+        39,
+        43
+      ],
+      "elevation": 1729.8,
+      "note": "全区最高点，顶部是一条开阔的浅色岩脊，天气晴好时可望见东侧海面。"
+    },
+    {
+      "id": "baishi",
+      "name": "白石梁",
+      "kind": "peak",
+      "kindLabel": "次峰",
+      "grid": [
+        89,
+        37
+      ],
+      "elevation": 1311.3,
+      "note": "主脊东段的次高峰，浅色石英岩脊向南缓缓收束。"
+    },
+    {
+      "id": "fengkou",
+      "name": "风口鞍",
+      "kind": "saddle",
+      "kindLabel": "鞍部",
+      "grid": [
+        68,
+        40
+      ],
+      "elevation": 752.7,
+      "note": "望海顶与白石梁之间最低的垭口，山风常年从这里穿过。"
+    },
+    {
+      "id": "dieshi",
+      "name": "叠石沟",
+      "kind": "valley",
+      "kindLabel": "溪谷",
+      "grid": [
+        40,
+        120
+      ],
+      "elevation": 310.0,
+      "note": "南坡季节性溪谷，沟床多卵石，是园区内最低的谷地之一。"
+    },
+    {
+      "id": "qiyun",
+      "name": "栖云台",
+      "kind": "viewpoint",
+      "kindLabel": "观景台",
+      "grid": [
+        73,
+        73
+      ],
+      "elevation": 981.2,
+      "note": "东侧肩部的平缓高台，现状为游客观景台。"
+    }
+  ]
+}

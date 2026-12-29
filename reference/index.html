@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>云脊·立体地形图台</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23F5F1E7'/%3E%3Cpath d='M8 48 25 19l9 15 7-9 15 23z' fill='%23B4553A'/%3E%3Cpath d='m8 48 17-29 4 7-12 22z' fill='%232B2A26' opacity='.55'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="importmap">
+    {"imports": {"three": "../vendor/three.module.js"}}
+  </script>
+</head>
+<body>
+  <div class="app">
+    <aside class="panel" aria-label="地图设置、图例与明信片">
+      <header class="masthead">
+        <p class="eyebrow">云脊地质公园 · 访客中心</p>
+        <h1>云脊<br><em>立体地形图台</em></h1>
+        <p class="lede">把 129×129 的合成高程摊开成一座可以转动的山。点一点读高程，换一个视角，寄一张明信片。</p>
+      </header>
+
+      <section class="block" aria-labelledby="h-view">
+        <h2 id="h-view">视角</h2>
+        <div class="preset-row" role="group" aria-labelledby="h-view">
+          <button class="chip preset is-active" type="button" data-preset="overview">全景</button>
+          <button class="chip preset" type="button" data-preset="peak">主峰</button>
+          <button class="chip preset" type="button" data-preset="valley">溪谷</button>
+          <button class="chip ghost" type="button" id="btn-reset">重置视角</button>
+        </div>
+      </section>
+
+      <section class="block" aria-labelledby="h-layers">
+        <h2 id="h-layers">图层</h2>
+        <div class="toggle-row">
+          <button class="toggle" type="button" id="toggle-contours" aria-pressed="true">等高线</button>
+          <button class="toggle" type="button" id="toggle-hillshade" aria-pressed="true">山体阴影</button>
+          <button class="toggle" type="button" id="toggle-labels" aria-pressed="true">地标</button>
+        </div>
+        <label class="field" for="contour-interval">
+          <span>等高距</span>
+          <select id="contour-interval">
+            <option value="50">50 m</option>
+            <option value="100" selected>100 m</option>
+            <option value="200">200 m</option>
+          </select>
+        </label>
+      </section>
+
+      <section class="block" aria-labelledby="h-postcard">
+        <h2 id="h-postcard">明信片</h2>
+        <label class="field caption-field" for="caption"><span>题记（最多 24 字）</span></label>
+        <input id="caption" type="text" autocomplete="off" spellcheck="false"
+               placeholder="把山脊寄给远方" value="把山脊寄给远方">
+        <button class="primary" type="button" id="btn-export">导出 1600×1000 PNG</button>
+        <p class="fine" id="export-status" aria-live="polite">导出会保留当前视角、题记与图层。</p>
+      </section>
+
+      <section class="block" aria-labelledby="h-landmarks">
+        <h2 id="h-landmarks">地标</h2>
+        <div class="landmark-list" id="landmark-list"></div>
+      </section>
+
+      <section class="block" aria-labelledby="h-legend">
+        <h2 id="h-legend">高程图例</h2>
+        <div class="legend" id="legend"></div>
+        <p class="fine">8 档高程色带 · 计曲线每 5 条加深</p>
+      </section>
+
+      <footer class="colophon">
+        <p>数据：云脊 DEM-01（129×129，40 m 格网，合成高程）。全部为虚构地理与合成数据；页面离线运行，不请求外部资源。</p>
+      </footer>
+    </aside>
+
+    <main class="stage" id="stage" aria-label="云脊地形三维视图">
+      <div class="labels" id="labels" aria-label="地图上的地标"></div>
+
+      <div class="hud readout" id="readout" aria-live="polite">
+        <span class="hud-label">高程读数</span>
+        <strong id="readout-value">点击地形读取高程</strong>
+        <span class="hud-sub" id="readout-grid"></span>
+      </div>
+
+      <div class="hud north" aria-label="指北针">
+        <div class="north-rose" id="north-arrow" aria-hidden="true">
+          <span class="north-n">N</span>
+          <span class="north-shaft"></span>
+        </div>
+      </div>
+
+      <div class="hud scale" aria-label="比例尺">
+        <div class="scale-line" id="scale-line"></div>
+        <span class="scale-label" id="scale-label">1 km</span>
+        <span class="scale-note">目标点处近似</span>
+      </div>
+
+      <p class="hint">拖动旋转 · 右键 / Shift 拖动平移 · 滚轮缩放 · 方向键旋转</p>
+    </main>
+  </div>
+
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>

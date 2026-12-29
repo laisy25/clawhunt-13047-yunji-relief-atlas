@@ -1,0 +1,10 @@
+$ python verifier/oracle.py
+# exit=0 elapsed=0.7s
+
+terrain 129x129 min=268.6 max=1729.8 mean=760.2 sha256=0b206c9ee9432f2b…
+landmarks 5; samples 14
+contours interval= 50 m: levels=29 segments=7951 indexSegments=1694 indexLevels=[500, 750, 1000, 1250, 1500]
+contours interval=100 m: levels=15 segments=3946 indexSegments=712 indexLevels=[500, 1000, 1500]
+contours interval=200 m: levels=7 segments=2014 indexSegments=274 indexLevels=[1000]
+legend: 269–500 m | 500–700 m | 700–900 m | 900–1100 m | 1100–1300 m | 1300–1500 m | 1500–1650 m | 1650–1730 m
+wrote C:\Users\36315\Documents\Codex\ClawHunt-Control\data\ClawHunt-DSH\13047\owner\project\verifier\expected.json

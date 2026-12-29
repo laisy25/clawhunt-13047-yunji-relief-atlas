@@ -1,0 +1,4 @@
+package: 云脊·立体地形图台
+order: ClawHunt #13047 / #04036 / 地形地图 / 中等
+files: 61
+packageSha256: ea2754cba96fab56d86b2605b10f90849f420a27452a92831a7dbbe4c2827b8f
