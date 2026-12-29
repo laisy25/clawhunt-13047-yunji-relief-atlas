@@ -6,7 +6,7 @@
   "format": "Visual Coding 3D 场景",
   "difficulty": "中等",
   "fileCount": 51,
-  "packageSha256": "fae59ac9a3e186814736ea2b2361e73c2755b4a4c7df50f0eebac5dd8e04ad10",
+  "packageSha256": "5be3cfc59b8d9c3294cc2e53323181437ec78af0ca339028773af5a66d65a4e8",
   "files": [
     {
       "path": ".gitattributes",
@@ -55,8 +55,8 @@
     },
     {
       "path": "input/generate_terrain.py",
-      "bytes": 12745,
-      "sha256": "a6ec2a96ab48b2928b73e10de5a7f2a39e4e2fbb39536dde0aec25025d60c57f"
+      "bytes": 12724,
+      "sha256": "b37b5a6e188e314bb77f03c2b4809c9082a0c1c8455427234e0cf0cfbaac417b"
     },
     {
       "path": "input/landmarks.json",
@@ -96,7 +96,7 @@
     {
       "path": "input/SHA256SUMS",
       "bytes": 1212,
-      "sha256": "cfb114b8bc85e5a165bd075ec70d81e65bf661ee0b4393934371af986fed8f1f"
+      "sha256": "07ddfc8fc87ea9ff1565ecf37f469bf6273a97403751eebe2ae594b1f1439e22"
     },
     {
       "path": "input/terrain-heightmap.png",
@@ -175,13 +175,13 @@
     },
     {
       "path": "scripts/collect-evidence.mjs",
-      "bytes": 4407,
-      "sha256": "9be8ac6fe85ae58c3fb0cc8dcc42eff8bdfdb32a45524517faceee23c9fd55fe"
+      "bytes": 4423,
+      "sha256": "d234a62f5b70e12899a5233038b60f017e17b0bbfd4ee704646f18e88765f3d9"
     },
     {
       "path": "scripts/hash-inputs.py",
-      "bytes": 624,
-      "sha256": "63ef71eb4be3bb529202a081c8178a918662e9d114be9d04552c9a7c35c57409"
+      "bytes": 619,
+      "sha256": "27ecba263252f5376c504cc3c201395c818aa12da710c6cd2eebc3a6423c2b5f"
     },
     {
       "path": "SOURCES_AND_LICENSES.md",
@@ -260,8 +260,8 @@
     },
     {
       "path": "verifier/oracle.py",
-      "bytes": 8922,
-      "sha256": "d7ac67d1a2a52be4de554ebf83c3f7bb45adb62757fb622e9e8fc1018ac61ce5"
+      "bytes": 8951,
+      "sha256": "97e02ac55a0e6ef605519ea40b2158b7e0c07141c776cc8aeb62a795f0706cc8"
     }
   ]
 }

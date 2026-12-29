@@ -352,9 +352,9 @@ def main() -> int:
     (out / "landmarks.json").write_text(landmarks_text, encoding="utf-8", newline="\n")
     write_previews(out, heights, lo, hi)
     digest = hashlib.sha256((out / "terrain.json").read_bytes()).hexdigest()
-    print(f"wrote {out / 'terrain.json'} ({N}x{N}, {lo}..{hi} m, sha256={digest})")
-    print(f"wrote {out / 'landmarks.json'} with {len(landmarks_doc['landmarks'])} landmarks")
-    print(f"wrote terrain-heightmap.png and terrain-preview.png")
+    print(f"wrote terrain.json ({N}x{N}, {lo}..{hi} m, sha256={digest})")
+    print(f"wrote landmarks.json with {len(landmarks_doc['landmarks'])} landmarks")
+    print("wrote terrain-heightmap.png and terrain-preview.png")
     return 0
 
 

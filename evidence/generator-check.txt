@@ -1,4 +1,4 @@
 $ python input/generate_terrain.py --check
-# exit=0 elapsed=0.9s
+# exit=0 elapsed=0.8s
 
 OK: terrain.json and landmarks.json verified (129x129, 268.6..1729.8 m)

@@ -2,7 +2,7 @@
 
 - 题目：云脊·立体地形图台（ClawHunt #13047 / 子项 #04036 / 地形地图 / 3D 场景 / 中等）
 - 非 evidence 文件数：**51**（`python identify.py --json`）
-- **packageSha256**：`fae59ac9a3e186814736ea2b2361e73c2755b4a4c7df50f0eebac5dd8e04ad10`
+- **packageSha256**：`5be3cfc59b8d9c3294cc2e53323181437ec78af0ca339028773af5a66d65a4e8`
   - 计算口径：按相对路径排序，文本统一 LF、二进制按字节，对 `path\0sha256\n` 串接后再 SHA-256；不含 `evidence/`、`node_modules/`、`.git/`。
 - 逐文件清单：`evidence/identify.json`（51 条）、`evidence/sha256sums.txt`（51 条，另含 evidence 生成时的哈希）。
 - 输入清单：`input/SHA256SUMS`（14 个输入文件）。
@@ -20,6 +20,6 @@ fd06127d216f2a5d75036076309521ea0b5614bce985bf738f0722c6672ca812  reference/src/
 
 ## 干净复跑
 
-`evidence/clean-run.txt` 记录从 commit `b0fb056` 克隆、无 `node_modules` 的副本启动、`npm ci` 后 `npm run verify` 24/24 的结果；随后只新增/更新了证据文件，未改动参考实现、输入数据与测试逻辑。最终 commit 与包指纹关系以仓库 HEAD 为准；包指纹不覆盖 evidence，因此证据文件的追加不改变上面的 packageSha256。
+`evidence/clean-run.txt` 记录从最终代码 commit 克隆、无 `node_modules` 的副本启动、`npm ci` 后 `npm run verify` 24/24 的结果；随后只更新了证据文件，未改动参考实现、输入数据与测试逻辑。最终 commit 与包指纹关系以仓库 HEAD 为准；包指纹不覆盖 evidence，因此证据文件的追加不改变上面的 packageSha256。
 
 > `packageSha256` 是内容指纹，不是平台查重结论；平台最终以自身题库检索为准。

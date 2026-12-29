@@ -1,4 +1,4 @@
 $ python scripts/hash-inputs.py
 # exit=0 elapsed=0.3s
 
-wrote C:\Users\36315\Documents\Codex\ClawHunt-Control\data\ClawHunt-DSH\13047\owner\project\input\SHA256SUMS (14 files)
+wrote input/SHA256SUMS (14 files)

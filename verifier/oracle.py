@@ -237,7 +237,7 @@ def main() -> int:
               f"segments={stats['segments']} indexSegments={stats['indexSegments']} "
               f"indexLevels={stats['indexLevels']}")
     print("legend: " + " | ".join(expected["legend"]))
-    print(f"wrote {OUTPUT_PATH}")
+    print(f"wrote {OUTPUT_PATH.relative_to(ROOT).as_posix()}")
     return 0
 
 

@@ -57,7 +57,7 @@ const envLines = [
   `platform: ${process.platform} ${os.release()} ${os.arch()}`,
   `node: ${process.version}`,
   `python: ${python}`,
-  `chrome: ${chrome}`,
+  `chrome: local CHROME_PATH or auto-detected (version below)`,
 ];
 for (const [label, args] of [
   ["npm", ["--version"]],
@@ -74,7 +74,7 @@ for (const [label, args] of [
   });
   envLines.push(`${label} version: ${(result.stdout || result.stderr || "unknown").trim()}`);
 }
-envLines.push(`PYTHON=${python}`, `CHROME_PATH=${chrome}`);
+envLines.push(`PYTHON=${python}`);
 writeFileSync(path.join(EVIDENCE, "env.txt"), envLines.join("\n") + "\n", "utf8");
 
 const skipped = new Set(["node_modules", ".git", ".tmp", "test-results", "playwright-report", "evidence", "__pycache__"]);

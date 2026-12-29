@@ -12,4 +12,4 @@ for path in sorted(p for p in BASE.rglob("*") if p.is_file() and p.name != "SHA2
     digest = hashlib.sha256(path.read_bytes()).hexdigest()
     lines.append(f"{digest}  {path.relative_to(BASE).as_posix()}")
 (BASE / "SHA256SUMS").write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
-print(f"wrote {BASE / 'SHA256SUMS'} ({len(lines)} files)")
+print(f"wrote input/SHA256SUMS ({len(lines)} files)")
