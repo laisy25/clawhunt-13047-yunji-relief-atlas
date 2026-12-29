@@ -20,6 +20,6 @@ fd06127d216f2a5d75036076309521ea0b5614bce985bf738f0722c6672ca812  reference/src/
 
 ## 干净复跑
 
-`evidence/clean-run.txt` 记录从最终代码 commit 克隆、无 `node_modules` 的副本启动、`npm ci` 后 `npm run verify` 24/24 的结果；随后只更新了证据文件，未改动参考实现、输入数据与测试逻辑。最终 commit 与包指纹关系以仓库 HEAD 为准；包指纹不覆盖 evidence，因此证据文件的追加不改变上面的 packageSha256。
+`evidence/clean-run.txt` 记录从 commit `2f25c8c` 克隆、无 `node_modules` 的副本启动、`npm ci` 后 `npm run verify` 24/24 的结果；随后只更新了证据文件，未改动参考实现、输入数据与测试逻辑。最终 commit 与包指纹关系以仓库 HEAD 为准；包指纹不覆盖 evidence，因此证据文件的追加不改变上面的 packageSha256。
 
 > `packageSha256` 是内容指纹，不是平台查重结论；平台最终以自身题库检索为准。
